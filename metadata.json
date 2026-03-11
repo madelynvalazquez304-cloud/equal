@@ -1,0 +1,5 @@
+{
+  "name": "Payment Verification Portal",
+  "description": "A multi-step secure portal for verifying payment status and identity.",
+  "requestFramePermissions": []
+}
